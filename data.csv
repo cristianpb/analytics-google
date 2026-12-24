@@ -1,13 +1,4 @@
 pagePath,deviceCategory,pageReferrer,searchTerm,country,city,totalUsers,sessions,averageSessionDuration,userEngagementDuration,bounceRate,date,hour,countryIsoCode
-/blog/grafana-dashboard,desktop,https://www.google.com/,,Iran,Babol,1,1,0,3,1,20261216,6,
-/,mobile,,,United States,Ashburn,1,1,0,0,1,20261216,8,US
-/blog/reachy-mini-homeassistant,desktop,,,United Kingdom,London,1,1,0,0,1,20261216,17,GB
-/,desktop,https://www.google.com/,,France,Antony,1,1,0,0,0,20261216,19,FR
-/about,desktop,https://cristianpb.github.io/,,France,Antony,1,1,9.457067,1,0,20261216,19,FR
-/blog,desktop,https://cristianpb.github.io/,,France,Antony,1,1,112.383908,1,0,20261216,19,FR
-/blog/application-revenue-prediction,desktop,https://cristianpb.github.io/blog/reachy-mini-homeassistant,,France,Antony,1,1,248.632082,0,0,20261216,19,FR
-/blog/reachy-mini-homeassistant,desktop,https://cristianpb.github.io/blog,,France,Antony,1,1,8.273801,0,0,20261216,19,FR
-/blog,desktop,,,United States,Ashburn,1,1,0,3,1,20261216,20,US
 /blog/reachy-mini-homeassistant,desktop,,,Austria,Vienna,1,1,0,3,1,20261217,12,AT
 /blog/reachy-mini-homeassistant,desktop,,,Ireland,Dublin,1,1,0,3,1,20261217,13,IE
 /blog/reachy-mini-homeassistant,mobile,,,Austria,Bruck an der Leitha,1,1,0,3,1,20261217,13,AT
@@ -22,7 +13,8 @@ pagePath,deviceCategory,pageReferrer,searchTerm,country,city,totalUsers,sessions
 /blog/document-detection,desktop,https://www.google.com/,,United States,Philadelphia,1,1,0,0,1,20261221,17,US
 /blog/jekyll-algolia,desktop,https://www.google.com/,,United States,Newburgh,1,1,0,0,1,20261221,22,US
 /,desktop,,,China,Shanghai,1,1,0,0,1,20261222,5,CN
-/common-images/data-augmentation-for-object-detection-rotation-and-shearing/image-rotation-opencv,desktop,,,India,,1,1,0,12,1,20261222,8,IN
+/common-images/data-augmentation-for-object-detection-rotation-and-shearing/image-rotation-opencv,desktop,,,India,(not set),1,1,0,12,1,20261222,8,IN
 /,desktop,,,United Kingdom,Pendlebury,1,1,0,0,1,20261222,9,GB
 /blog/raspberry-video-stream,desktop,,,China,Suzhou,1,1,0,3,1,20261222,12,CN
 /common-images/data-augmentation-for-object-detection-rotation-and-shearing/image-rotation-opencv,desktop,,,China,Jinan,1,1,0,3,1,20261222,15,CN
+/blog/traefik-goaccess,mobile,,,France,,1,1,0,0,1,20261223,12,FR
